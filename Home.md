@@ -1,4 +1,3 @@
-![Logo Fecomercio SENAC](https://www.senacrs.com.br/imagens/logo_fecomercio_senac.png)
 ***
 # Virtual Pub - API 
 ## _Autenticação e cadastro de cervejas_
