@@ -28,9 +28,9 @@ Criar uma  **API** (Interface de Programação de Aplicativos) com o objetivo de
 Abaixo seguem os requisitos funcionais e não funcionais do sistema:
 
 ### Requisitos Funcionais
-* [RF 001] O usuário poderá fazer 
-* [RF 002] O usuário poderá visualizar suas cervejas
-* [RF 003] O usuário poderá cadastrar cervejas
+* [RF 001] O fabricante poderá fazer login no aplicativo
+* [RF 002] O fabricante poderá visualizar suas cervejas
+* [RF 003] O fabricante poderá cadastrar cervejas
 
 ### Requisitos Não Funcionais
 * [RNF 001] Para desenvolvimento WEB o projeto utilizará a linguagem de programação PHP
