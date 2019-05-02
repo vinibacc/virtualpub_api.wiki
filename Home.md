@@ -3,10 +3,9 @@
 ## _Autenticação e cadastro de cervejas_
 ***
 Vinicius Ugoski Bacchieri
+***
+## Repositorio APP
 
-repositorios
-
-[Web](https://github.com/virtual-pub/Virtual-pub-web)
 [App](https://github.com/virtual-pub/app)
 ***
 ## Resumo
