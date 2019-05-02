@@ -3,6 +3,11 @@
 ## _Autenticação e cadastro de cervejas_
 ***
 Vinicius Ugoski Bacchieri
+
+repositorios
+
+[Web](https://github.com/virtual-pub/Virtual-pub-web)
+[App](https://github.com/virtual-pub/app)
 ***
 ## Resumo
 _Virtual pub_ é uma rede social que ajuda consumidores de cervejas artesanais a descobrirem novos tipos e marcas, para fins de conhecimento e consumo, além de auxiliar os fabricantes no sentido de divulgar seu produto.
